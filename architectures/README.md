@@ -36,6 +36,36 @@ Quick reference of the most widely used architectures in commercial and open-sou
 | Connect SaaS applications | `n8n` |
 | Store and distribute event streams | `Kafka` |
 
+## Framework Quick Reference
+
+| Framework | Primary Purpose |
+| :--- | :--- |
+| `NiFi` | Collect, route, and transform data |
+| `Flink` | Process streaming data in real time |
+| `Temporal` | Orchestrate reliable business workflows |
+| `LangGraph` | Orchestrate AI agents |
+| `n8n` | Automate business tasks and app integrations |
+| `Kafka` / `Redpanda` | Store, replay, and distribute event streams |
+| `MQTT` (`EMQX` / `HiveMQ`) | Lightweight pub/sub messaging for edge and IoT devices |
+| `ZeroMQ` | Ultra-low-latency local inter-process messaging |
+| `RabbitMQ` / `NATS` | Queue and route async messages between services |
+| `Airflow` / `Prefect` | Schedule and monitor batch pipelines |
+| `Spark` | Process large-scale distributed batch and stream data |
+| `dbt` | Transform and test SQL analytics models |
+| `Iceberg` / `Delta Lake` | Open table formats for reliable data lakehouses |
+| `OPA` | Enforce versioned policy and safety rules (`allow / deny`) |
+| `OR-Tools` | Solve constraint and route optimization problems |
+| `SHAP` | Explain which input features drove an ML decision |
+| `ONNX Runtime` / `TensorRT` | Run fast ML inference on edge and GPU devices |
+| `MLflow` | Track experiments, model versions, and rollouts |
+| `Qdrant` / `pgvector` | Store and search vector embeddings for AI/RAG |
+| `Redis` | High-speed in-memory cache, state, and lightweight queues |
+| `SQLite` | Lightweight embedded local database (offline-safe) |
+| `gRPC` | Fast, typed binary RPC between services |
+| `Kubernetes` / `k3s` | Run and scale containers in cloud and edge |
+| `OpenTelemetry` | Standardize traces, metrics, and log collection |
+| `Prometheus` / `Grafana` | Collect metrics, alert, and visualize dashboards |
+
 ## Choosing Quickly
 
 - **Start simple:** Modular Monolith + Request-Driven API + one database.
