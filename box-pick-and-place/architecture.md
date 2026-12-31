@@ -4,7 +4,7 @@
 
 | # | Step | Startup Way | Enterprise Way | Why Upgrade |
 | :- | :--- | :--- | :--- | :--- |
-| 1 | **Sense** | `FastAPI` + `Pydantic` | `Kafka` + `Protobuf` + `Flink` | Real-time streaming + strict schema |
+| 1 | **Sense** | `MQTT` / `WebSockets` + `Protobuf` | `Kafka` + `Protobuf` + `Flink` | Real-time streaming + strict schema |
 | 2 | **Memory / Features** | `PostgreSQL` | `Feast` (`Redis` + `Iceberg`) + `Qdrant` | Fast online features + past-case recall |
 | 3 | **Orchestrator** | `Prefect` / `LangGraph` | `Temporal` | Crash-proof durable workflows + sagas |
 | 4 | **Rules & Optimization** | Python rule checks | `OPA` + `OR-Tools` | Versioned safety policies + optimal packing |
