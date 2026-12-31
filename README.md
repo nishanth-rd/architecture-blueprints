@@ -4,6 +4,12 @@ Modern pure-software reference architectures — one folder per use case, compar
 
 No application code here — concise diagrams and framework maps for learning system design.
 
+## Top-Level Architectures
+
+| Reference | Scope |
+| :--- | :--- |
+| [architectures/README.md](./architectures/README.md) | Popular commercial & open-source architectures (EDA, batch, streaming, microservices, serverless, edge-to-cloud, lakehouse, AI) |
+
 ## Use Cases
 
 | Use Case | Blueprint |
@@ -15,6 +21,8 @@ No application code here — concise diagrams and framework maps for learning sy
 ```text
 architecture-blueprints/
 ├── README.md
+├── architectures/
+│   └── README.md
 └── <use-case>/
     └── architecture.md
 ```
