@@ -66,6 +66,19 @@ Quick reference of the most widely used architectures in commercial and open-sou
 | `OpenTelemetry` | Standardize traces, metrics, and log collection |
 | `Prometheus` / `Grafana` | Collect metrics, alert, and visualize dashboards |
 
+## Orchestration Categories
+
+| Category | Purpose | Popular Tools |
+| :--- | :--- | :--- |
+| AI agent orchestration | Coordinate intelligent agents | LangGraph, CrewAI, Microsoft Agent Framework |
+| Workflow automation | Connect applications and business processes | n8n, Zapier, Power Automate |
+| Data orchestration | Schedule and coordinate data pipelines | Apache Airflow, Dagster, Prefect |
+| Durable workflow orchestration | Manage long-running, failure-resistant workflows | Temporal, Azure Durable Functions |
+| Infrastructure orchestration | Deploy and manage application workloads | Kubernetes, Argo Workflows |
+| Service / business process orchestration | Coordinate microservices & approvals | AWS Step Functions, Camunda, Conductor |
+| ML pipeline orchestration | Coordinate training, eval, and model rollouts | Kubeflow, Metaflow, ZenML |
+| Edge / fleet orchestration | Deploy and update workloads across devices | k3s, AWS IoT Greengrass, Balena |
+
 ## Choosing Quickly
 
 - **Start simple:** Modular Monolith + Request-Driven API + one database.
