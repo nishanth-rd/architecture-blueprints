@@ -2,7 +2,7 @@
 
 Quick reference of the most widely used architectures in commercial and open-source software.
 
-> **Use cases** apply these building blocks to concrete problems (for example, [box-pick-and-place](../box-pick-and-place/architecture.md)).
+> **Use cases** apply these building blocks to concrete problems (for example, [box-pick-and-place](../use-cases/box-pick-and-place/architecture.md) and [industrial-automated-driving](../use-cases/industrial-automated-driving/architecture.md)).
 
 ## Reference Table
 

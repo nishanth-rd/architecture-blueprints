@@ -14,7 +14,8 @@ No application code here — concise diagrams and framework maps for learning sy
 
 | Use Case | Blueprint |
 | :--- | :--- |
-| Box Pick-and-Place (Software Flow) | [box-pick-and-place/architecture.md](./box-pick-and-place/architecture.md) |
+| Box Pick-and-Place (Software Flow) | [use-cases/box-pick-and-place/architecture.md](./use-cases/box-pick-and-place/architecture.md) |
+| Industrial Automated Driving (Closed Environment) | [use-cases/industrial-automated-driving/architecture.md](./use-cases/industrial-automated-driving/architecture.md) |
 
 ## Structure
 
@@ -23,6 +24,7 @@ architecture-blueprints/
 ├── README.md
 ├── architectures/
 │   └── README.md
-└── <use-case>/
-    └── architecture.md
+└── use-cases/
+    └── <use-case>/
+        └── architecture.md
 ```
