@@ -23,6 +23,19 @@ Quick reference of the most widely used architectures in commercial and open-sou
 | **Edge & Modern AI** | **Edge-to-Cloud (Hot / Cold)** | Edge (ms control) → Cloud (telemetry & OTA) | Robotics, IoT, factories, offline-first | MQTT + Docker + Grafana Cloud | k3s + MQTT→Kafka + OpenTelemetry | Fleet sync & firmware rollout |
 | **Edge & Modern AI** | **RAG / Agentic AI Pipeline** | Query → Retrieve → LLM + Tools → Verify | Grounded Q&A, copilots, automation | pgvector + FastAPI + SDK | Qdrant / Milvus + LangGraph + vLLM + Evals | Hallucinations, latency & token cost |
 
+## Requirement → Recommended Approach
+
+| Requirement | Recommended Approach |
+| :--- | :--- |
+| Trigger an action when something happens | Event-driven |
+| Process millions of events continuously | Stream processing |
+| Coordinate multiple business steps | `Temporal` |
+| Analyze continuous data streams | `Flink` |
+| Move data between systems | `NiFi` |
+| Execute AI reasoning workflows | `LangGraph` |
+| Connect SaaS applications | `n8n` |
+| Store and distribute event streams | `Kafka` |
+
 ## Choosing Quickly
 
 - **Start simple:** Modular Monolith + Request-Driven API + one database.
